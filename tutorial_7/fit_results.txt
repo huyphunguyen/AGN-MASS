@@ -1,0 +1,158 @@
+============================================================
+AGN1
+============================================================
+brokenpowerlaw + br + nr_OIII5007 + nr_OIII4958 + nr_NII6584 + nr_NIII6548 + nr_[OII]_3726 + nr_[OII]_3728 + nr_[NeIII]_3868 + nr_[OIII]_4363 + nr_Heps_3970 + nr_Hd_4101 + nr_Hg_4340 + nr_Hb_4861 + feii
+   Param        Type          Value          Min          Max      Units
+   -----        ----          -----          ---          ---      -----
+   brokenpowerlaw.refer thawed      3019.52         3000         3020  angstroms
+   brokenpowerlaw.ampl thawed      2.71039      2.45402      2.71234  angstroms
+   brokenpowerlaw.index1 thawed     -1.53728           -3            0           
+   brokenpowerlaw.index2 thawed    -0.343965           -1            1           
+   br.amp_Heps_3970 thawed    0.0191358            0          600           
+   br.amp_Hd_4102 thawed    0.0146562            0          600           
+   br.amp_Hg_4340 thawed    0.0201452            0          600           
+   br.amp_Hb_4861 thawed      1.62296            0          600           
+   br.offs_kms  thawed      1084.34        -3000         3000       km/s
+   br.fwhm      thawed       7888.4         1000         8000       km/s
+   nr_OIII5007.ampl thawed      9.74458          0.2         1000           
+   nr_OIII5007.pos frozen       5006.8            0  3.40282e+38  angstroms
+   nr_OIII5007.offs_kms thawed    0.0286686            0          300       km/s
+   nr_OIII5007.fwhm thawed      637.336          100          900       km/s
+   nr_OIII4958.ampl linked      3.24819 expr: nr_OIII5007.ampl / 3.0           
+   nr_OIII4958.pos frozen       4958.9            0  3.40282e+38  angstroms
+   nr_OIII4958.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_OIII4958.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_NII6584.ampl thawed      5.07085            0          500           
+   nr_NII6584.pos frozen      6583.46            0  3.40282e+38  angstroms
+   nr_NII6584.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_NII6584.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_NIII6548.ampl linked      1.69028 expr: nr_NII6584.ampl / 3.0           
+   nr_NIII6548.pos frozen      6548.05            0  3.40282e+38  angstroms
+   nr_NIII6548.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_NIII6548.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_[OII]_3726.ampl thawed      1.90291            0          500           
+   nr_[OII]_3726.pos frozen      3726.03            0  3.40282e+38  angstroms
+   nr_[OII]_3726.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_[OII]_3726.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_[OII]_3728.ampl thawed      3.03003            0          500           
+   nr_[OII]_3728.pos frozen      3728.82            0  3.40282e+38  angstroms
+   nr_[OII]_3728.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_[OII]_3728.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_[NeIII]_3868.ampl thawed      1.37881            0          500           
+   nr_[NeIII]_3868.pos frozen      3868.76            0  3.40282e+38  angstroms
+   nr_[NeIII]_3868.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_[NeIII]_3868.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_[OIII]_4363.ampl thawed     0.419458            0          500           
+   nr_[OIII]_4363.pos frozen      4363.21            0  3.40282e+38  angstroms
+   nr_[OIII]_4363.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_[OIII]_4363.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_Heps_3970.ampl thawed     0.824066            0          500           
+   nr_Heps_3970.pos frozen      3970.08            0  3.40282e+38  angstroms
+   nr_Heps_3970.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_Heps_3970.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_Hd_4101.ampl thawed    0.0286686            0          500           
+   nr_Hd_4101.pos frozen      4101.74            0  3.40282e+38  angstroms
+   nr_Hd_4101.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_Hd_4101.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_Hg_4340.ampl thawed    0.0287698            0          500           
+   nr_Hg_4340.pos frozen      4340.47            0  3.40282e+38  angstroms
+   nr_Hg_4340.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_Hg_4340.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   nr_Hb_4861.ampl thawed     0.686024            0          500           
+   nr_Hb_4861.pos frozen      4861.33            0  3.40282e+38  angstroms
+   nr_Hb_4861.offs_kms linked    0.0286686 expr: nr_OIII5007.offs_kms       km/s
+   nr_Hb_4861.fwhm linked      637.336   expr: nr_OIII5007.fwhm       km/s
+   feii.amp_a2D2 thawed      2.07085            0         1000           
+   feii.amp_a4G thawed      2.07085            0         1000           
+   feii.amp_a4H thawed      2.07085            0         1000           
+   feii.amp_a6S thawed      2.07085            0         1000           
+   feii.amp_b2H thawed      2.07085            0         1000           
+   feii.amp_b4F thawed      2.07085            0         1000           
+   feii.amp_b4P thawed      2.07085            0         1000           
+   feii.amp_y4G thawed      2.07085            0         1000           
+   feii.amp_b4G thawed      2.07085            0         1000           
+   feii.amp_x4D thawed      2.07085            0         1000           
+   feii.amp_y4P thawed      2.07085            0         1000           
+   feii.offs_kms thawed     0.070852        -3000         3000           
+   feii.fwhm    thawed      2000.07         1000         4000           
+Method                = levmar
+Statistic             = chi2
+Initial fit statistic = 10915.3
+Final fit statistic   = 10888.9 at function evaluation 700
+Data points           = 4549
+Degrees of freedom    = 4514
+Probability [Q-value] = 0
+Reduced statistic     = 2.41226
+Change in statistic   = 26.3677
+   brokenpowerlaw.refer   3019.52      +/- 110.596     
+   brokenpowerlaw.ampl   2.71039      +/- 0.177261    
+   brokenpowerlaw.index1   -1.53728     +/- 0.0687615   
+   brokenpowerlaw.index2   -0.343965    +/- 0.119872    
+   br.amp_Heps_3970   0.0191358    +/- 0.093161    
+   br.amp_Hd_4102   0.0146562    +/- 0.104875    
+   br.amp_Hg_4340   0.0201452    +/- 0.139637    
+   br.amp_Hb_4861   1.62296      +/- 0.159012    
+   br.offs_kms    1084.34      +/- 404.596     
+   br.fwhm        7888.4       +/- 859.815     
+   nr_OIII5007.ampl   9.74458      +/- 0.525748    
+   nr_OIII5007.offs_kms   0.0286686    +/- 18.3988     
+   nr_OIII5007.fwhm   637.336      +/- 34.2694     
+   nr_NII6584.ampl   5.07085      +/- 0           
+   nr_[OII]_3726.ampl   1.90291      +/- 0.679334    
+   nr_[OII]_3728.ampl   3.03003      +/- 0.652263    
+   nr_[NeIII]_3868.ampl   1.37881      +/- 0.314038    
+   nr_[OIII]_4363.ampl   0.419458     +/- 0.432699    
+   nr_Heps_3970.ampl   0.824066     +/- 0.30447     
+   nr_Hd_4101.ampl   0.0286686    +/- 0.372975    
+   nr_Hg_4340.ampl   0.0287698    +/- 0.385391    
+   nr_Hb_4861.ampl   0.686024     +/- 0.436373    
+   feii.amp_a2D2   2.07085      +/- 0           
+   feii.amp_a4G   2.07085      +/- 0           
+   feii.amp_a4H   2.07085      +/- 0           
+   feii.amp_a6S   2.07085      +/- 0           
+   feii.amp_b2H   2.07085      +/- 0           
+   feii.amp_b4F   2.07085      +/- 0           
+   feii.amp_b4P   2.07085      +/- 0           
+   feii.amp_y4G   2.07085      +/- 0           
+   feii.amp_b4G   2.07085      +/- 0           
+   feii.amp_x4D   2.07085      +/- 0           
+   feii.amp_y4P   2.07085      +/- 0           
+   feii.offs_kms   0.070852     +/- 0           
+   feii.fwhm      2000.07      +/- 0           
+
+============================================================
+AGN2
+============================================================
+brokenpowerlaw + br + feii
+   Param        Type          Value          Min          Max      Units
+   -----        ----          -----          ---          ---      -----
+   brokenpowerlaw.refer thawed         1455         1445         1455  angstroms
+   brokenpowerlaw.ampl thawed      1.87065      1.69249      1.87065  angstroms
+   brokenpowerlaw.index1 thawed    -0.546181           -3            0           
+   brokenpowerlaw.index2 thawed    -0.663978           -1            1           
+   br.amp_Lya_1216 thawed      7.21699            0          600           
+   br.offs_kms  thawed      69.9692        -3000         3000       km/s
+   br.fwhm      thawed      4923.73         1000        10000       km/s
+   feii.offs_kms thawed            0        -3000         3000           
+   feii.fwhm    thawed         2000         1000         4000           
+Method                = levmar
+Statistic             = chi2
+Initial fit statistic = 6362.45
+Final fit statistic   = 6354.58 at function evaluation 163
+Data points           = 4150
+Degrees of freedom    = 4141
+Probability [Q-value] = 4.13158e-98
+Reduced statistic     = 1.53455
+Change in statistic   = 7.87783
+   brokenpowerlaw.refer   1455         +/- 103.749     
+   brokenpowerlaw.ampl   1.87065      +/- 0.125034    
+   brokenpowerlaw.index1   -0.546181    +/- 0.163776    
+   brokenpowerlaw.index2   -0.663978    +/- 0.210356    
+   br.amp_Lya_1216   7.21699      +/- 0.250585    
+   br.offs_kms    69.9692      +/- 75.851      
+   br.fwhm        4923.73      +/- 185.72      
+   feii.offs_kms   0            +/- 0           
+   feii.fwhm      2000         +/- 0           
+WARNING: parameter value brokenpowerlaw.refer is at its maximum boundary 1455.0
+WARNING: parameter value brokenpowerlaw.ampl is at its maximum boundary 1.8706517100334168
+
